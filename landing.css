@@ -1,0 +1,688 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f9fafb;
+    color: #1A73E8;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1a73e8;
+}
+
+.btn {
+    background-color: #1a73e8;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0f52ba;
+}
+
+.hero {
+    background-image: url('img.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    position: relative;
+}
+.hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); 
+    z-index: 1;
+}
+
+.hero .hero-content {
+    position: relative;
+    z-index: 2; 
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
+
+.hero span {
+    display: block;
+    margin: 15px 0;
+    font-size: 1rem;
+}
+
+.hero-description {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+}
+
+/* Why Attend Section Styles */
+.why-attend .cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.why-attend .card {
+    background: transparent;
+    color: #1f2937;
+    padding: 0;
+    width: 220px;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.why-attend .icon-box {
+    background-color: #649EEA;
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.why-attend .icon-box i {
+    color: white;
+    font-size: 30px;
+}
+
+.why-attend h3 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.why-attend p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Sponsors Section Styles */
+.sponsors {
+    position: relative;
+}
+
+.sponsor-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.sponsor-card {
+    background: transparent;
+    color: #1f2937;
+    padding: 0;
+    width: 220px;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sponsor-icon-box {
+    background-color: #649EEA;
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.sponsor-icon-box i {
+    color: white;
+    font-size: 30px;
+}
+
+.sponsor-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.sponsor-card p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Rest of your CSS remains the same */
+.speakers,
+.sponsors {
+    position: relative;
+}
+
+.section-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #CEE3FF;
+    z-index: -1;
+}
+
+.card {
+    background: #649EEA;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.speakers {
+    position: relative;
+    background: transparent;
+}
+
+.speaker-cards {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.speaker-card {
+    background: #5082C5;
+    color: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    width: 280px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: relative;
+}
+
+.speaker-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.speaker-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+.speaker-title {
+    display: block;
+    font-size: 0.9rem; 
+    margin-bottom: 15px;
+    color: #e0e0e0;
+}
+
+.speaker-description {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    text-align: center; 
+}
+
+.schedule table,
+.tickets table {
+    width: 90%;
+    margin-top: 1%;
+    margin: 0 auto 30px auto;
+    border-collapse: collapse;
+    box-shadow: 0 2px 8px #ddd;
+    background-color: #4C97F9;
+    color: #ddd;
+}
+.tickets {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.tickets table {
+    width: 90%;
+    margin: 0 auto 30px auto;
+    border-collapse: collapse;
+    box-shadow: 0 2px 8px #ddd;
+    background-color: #4C97F9;
+    color: #ddd;
+}
+
+.tickets th, .tickets td {
+    border: 1px solid #ddd;
+    padding: 15px 10px;
+    font-size: 1rem;
+}
+
+.tickets th {
+    background-color: #4C97F9;
+    color: white;
+}
+
+.ticket-form {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+    align-items: flex-end;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.ticket-type {
+    text-align: left;
+}
+
+.button-group {
+    text-align: right;
+}
+
+.button-group .btn {
+    padding: 12px 30px;
+    font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .form-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .button-group {
+        text-align: left;
+    }
+    
+    .form-group {
+        min-width: 100%;
+    }
+}
+
+.schedule th,
+.schedule td,
+.tickets th,
+.tickets td {
+    border: 1px solid #ddd;
+    padding: 15px 10px;
+    font-size: 1rem;
+}
+
+.schedule th,
+.tickets th {
+    background-color: #4C97F9;
+    color: white;
+}
+
+form {
+    margin-left: 75px;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+form input,
+form select {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.testimonials {
+    position: relative;
+}
+
+.testimonials .section-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #CEE3FF;
+    z-index: -1;
+}
+
+.testimonial-cards {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.testimonial-card {
+    background: #5082C5; /* Changed to 5082C5 */
+    color: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: relative;
+    border-left: none; /* Removed left border */
+}
+
+.testimonial-star {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: #FFD700;
+    font-size: 1.2rem;
+}
+
+.testimonial-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.testimonial-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.testimonial-title {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    color: #e0e0e0;
+}
+
+.testimonial-text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    text-align: center;
+    font-style: normal;
+    color: white;
+}
+.faqs .faq {
+    margin-top: 20px;
+    max-width: 800px;
+    margin: 1% 20px auto;
+    text-align: left;
+}
+
+.faqs h3 {
+    color: #1a73e8;
+    margin-bottom: 5px;
+}
+
+.venue {
+    padding: 60px 20px;
+    text-align: left;
+}
+
+.venue h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: #1a73e8;
+}
+
+.venue p {
+    text-align: left;
+    margin-left: 15%;
+}
+
+.venue-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.venue-img {
+    margin-top: 1%;
+    flex: 1;
+    max-width: 500px;
+}
+
+.venue-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+.venue-map {
+    margin-top: 1%;
+    flex: 1;
+    max-width: 500px;
+    max-height: 800px;
+}
+
+.venue-map iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 12px;
+}
+
+.faqs {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 30px auto 0;
+}
+
+.faq-card {
+    background-color: #649EEA;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 25px;
+    cursor: pointer;
+}
+
+.faq-question h3 {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin: 0;
+    text-align: left;
+}
+
+.dropdown-icon {
+    color: white;
+    font-size: 1rem;
+    transition: transform 0.3s ease;
+}
+
+
+footer {
+    background-color: #FAF9F6;
+    color: #333;
+    padding: 60px 20px 30px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-main {
+    flex: 2;
+    padding-right: 40px;
+}
+
+.footer-heading {
+    font-size: 1.8rem;
+    margin: 0 0 15px 0;
+    font-weight: 600;
+    color: #1a73e8;
+    text-align: left;
+}
+
+.footer-subtext {
+    font-size: 1.1rem;
+    margin: 0 0 25px 0;
+    color: #555;
+    text-align: left;
+}
+
+.footer-form {
+    display: flex;
+    max-width: 500px;
+}
+
+.footer-form input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px 0 0 6px;
+    font-size: 1rem;
+}
+
+.footer-form .btn {
+    border-radius: 0 6px 6px 0;
+    padding: 12px 25px;
+}
+
+.footer-title {
+    font-size: 1.2rem;
+    margin: 0 0 15px 0;
+    color: #1a73e8;
+    text-align: left;
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.footer-list li {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 50px;
+    color: #777;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .footer-main {
+        padding-right: 0;
+    }
+    
+    .footer-heading {
+        font-size: 1.5rem;
+    }
+    
+    .footer-form {
+        flex-direction: column;
+        max-width: 100%;
+    }
+    
+    .footer-form input,
+    .footer-form .btn {
+        width: 100%;
+        border-radius: 6px;
+    }
+    
+    .footer-form .btn {
+        margin-top: 10px;
+    }
+}
+
